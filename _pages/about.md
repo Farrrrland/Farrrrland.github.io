@@ -29,13 +29,14 @@ Currently I am a research intern at Alibaba Group, working on the ROLL project (
 .timeline .date { display: inline-block; font-size: 0.85em; font-weight: 600; color: #484747; background: #f0f0f0; padding: 1px 8px; border-radius: 4px; margin-right: 6px; font-family: monospace; }
 </style>
 <ul class="timeline">
+  <li><span class="date">2026.08</span> <a href="https://arxiv.org/pdf/2608.14498">Rollplex</a> released to arXiv.</li>
   <li><span class="date">2026.05</span> <a href="https://arxiv.org/abs/2605.06534">ROSE</a> released to arXiv.</li>
   <li><span class="date">2026.05</span> RollArt and Weave accepted to <b><a href="https://www.usenix.org/conference/osdi26">OSDI 2026</a></b> 🎉.</li>
   <li><span class="date">2026.02</span> RollPacker is open-sourced on <a href="https://github.com/Farrrrland/RollPacker">GitHub</a>.</li>
   <li><span class="date">2026.01</span> Excited to share our practical experiences on ROLL @ <a href="https://mp.weixin.qq.com/s/hZClWYRiib6jeHN73m9dig">OpenAnolis x SGLang MeetUp</a>.</li>
-  <li><span class="date">2025.12</span> <a href="https://arxiv.org/abs/2512.22560v1">RollArt</a> and <a href="https://arxiv.org/abs/2512.11306">RollMux</a> released to arXiv.</li>
+  <!-- <li><span class="date">2025.12</span> <a href="https://arxiv.org/abs/2512.22560v1">RollArt</a> and <a href="https://arxiv.org/abs/2512.11306">RollMux</a> released to arXiv.</li> -->
   <li><span class="date">2025.12</span> RollPacker is accepted to <b><a href="https://www.usenix.org/conference/nsdi26">NSDI 2026</a></b> 🎉</li>
-  <li><span class="date">2025.09</span> <a href="https://arxiv.org/abs/2509.21009">RollPacker</a> released to arXiv.</li>
+  <!-- <li><span class="date">2025.09</span> <a href="https://arxiv.org/abs/2509.21009">RollPacker</a> released to arXiv.</li> -->
   <!-- <li><span class="date">2025.03</span> Excited to start my internship @ Alibaba with <a href="https://alibaba.github.io/ROLL/">ROLL</a> team!</li>
   <li><span class="date">2023.03</span> One paper accepted to <b><a href="https://dsn2023.dei.uc.pt/">DSN 2023</a></b> 🎉🎉🎉</li>
   <li><span class="date">2021.11</span> Excited to start my internship @ MSRA <a href="https://www.microsoft.com/en-us/research/group/data-knowledge-intelligence/">DKI</a> group!</li> -->
