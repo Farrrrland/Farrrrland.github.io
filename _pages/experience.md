@@ -14,7 +14,7 @@ author_profile: true
 .timeline .date { display: inline-block; font-size: 0.85em; font-weight: 600; color: #666; background: #f0f0f0; padding: 1px 8px; border-radius: 4px; margin-right: 6px; font-family: monospace; }
 </style>
 <ul class="timeline">
-  <li><span class="date">2025.03 - present</span> Research Intern @ Alibaba, working on <a href="https://alibaba.github.io/ROLL/">ROLL</a>.</li>
+  <li><span class="date">2025.03 - 2026.12</span> Research Intern @ Alibaba, working on <a href="https://alibaba.github.io/ROLL/">ROLL</a>.</li>
   <li><span class="date">2021.11 - 2022.06</span> Research Intern @ MSRA, <a href="https://www.microsoft.com/en-us/research/group/data-knowledge-intelligence/">Data Knowledge and Intelligence</a> group.</li>
   <li><span class="date">2021.05 - 2021.10</span> Research Assistant @ UChicago, <a href="https://labs.globus.org/">Globus Lab</a>.</li>
 </ul>
